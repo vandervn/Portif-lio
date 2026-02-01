@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfólio | Desenvolvedor Full Stack</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    
+    <style>
+        :root {
+            --primary: #38bdf8;
+            --primary-hover: #0ea5e9;
+            --bg: #0f172a;
+            --card-bg: #1e293b;
+            --header-bg: #020617;
+            --text-main: #f8fafc;
+            --text-dim: #94a3b8;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', -apple-system, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* Header com efeito de Glassmorphism */
+        header {
+            background: rgba(2, 6, 23, 0.8);
+            backdrop-filter: blur(10px);
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 1px solid #334155;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header h1 {
+            color: var(--primary);
+            font-size: 3rem;
+            letter-spacing: -1px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: var(--text-dim);
+            font-weight: 300;
+        }
+
+        nav {
+            background: var(--header-bg);
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 15px;
+        }
+
+        nav a {
+            color: var(--text-dim);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: var(--transition);
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        section {
+            padding: 100px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        section h2 {
+            color: var(--primary);
+            margin-bottom: 40px;
+            font-size: 2.2rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        section h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 50px;
+            height: 4px;
+            background: var(--primary);
+            border-radius: 2px;
+        }
+
+        /* Skills Grid */
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 15px;
+        }
+
+        .skill-card {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid #334155;
+            transition: var(--transition);
+            cursor: default;
+        }
+
+        .skill-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        /* Projects Grid */
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .project-card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 16px;
+            border: 1px solid #334155;
+            transition: var(--transition);
+        }
+
+        .project-card:hover {
+            background: #273549;
+            transform: scale(1.02);
+        }
+
+        .project-card h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .project-card p {
+            color: var(--text-dim);
+            font-size: 0.95rem;
+        }
+
+        /* Botão estilizado */
+        .btn-contact {
+            background: var(--primary);
+            color: var(--bg);
+            border: none;
+            padding: 15px 35px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 1rem;
+            border-radius: 50px;
+            transition: var(--transition);
+            box-shadow: 0 4px 15px rgba(56, 189, 248, 0.3);
+        }
+
+        .btn-contact:hover {
+            background: var(--primary-hover);
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(56, 189, 248, 0.4);
+        }
+
+        footer {
+            background: var(--header-bg);
+            text-align: center;
+            padding: 40px;
+            color: var(--text-dim);
+            border-top: 1px solid #334155;
+        }
+
+        /* Responsividade */
+        @media (max-width: 600px) {
+            header h1 { font-size: 2rem; }
+            nav { gap: 15px; }
+            nav a { font-size: 0.75rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Alex Vander</h1>
+    <p>Desenvolvedor Full Stack </p>
+</header>
+
+<nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#skills">Skills</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<section id="sobre">
+    <h2>Sobre Mim</h2>
+    <p style="font-size: 1.1rem; max-width: 800px;">
+       Estudante de Bacharelado em Sistema de informaçao como objetivo me tornar
+        Desenvolvedor Full Stack. Gosto de criar aplicações completas, do front-end
+        ao back-end, sempre buscando aprender e evoluir na área.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Minhas Skills</h2>
+    <div class="skills">
+        <div class="skill-card"><strong>HTML5</strong></div>
+        <div class="skill-card"><strong>CSS3</strong></div>
+        <div class="skill-card"><strong>JavaScript</strong></div>
+        <div class="skill-card"><strong>React.js</strong></div>
+        <div class="skill-card"><strong>Node.js</strong></div>
+        <div class="skill-card"><strong>PostgreSQL</strong></div>
+    </div>
+</section>
+
+<section id="projetos">
+    <h2>Projetos Destaque</h2>
+    <div class="projects">
+        <div class="project-card">
+            <h3>🔐 Sistema Auth Full Stack</h3>
+            <p>Aplicação completa com login, criptografia de senhas e banco de dados persistente.</p>
+        </div>
+        <div class="project-card">
+            <h3>📝 Task Master</h3>
+            <p>Gerenciador de tarefas com filtros avançados e salvamento em nuvem.</p>
+        </div>
+        <div class="project-card">
+            <h3>🚀 API de E-commerce</h3>
+            <p>Backend escalável construído com Node.js e Express para gerenciamento de vendas.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contato" style="text-align: center;">
+    <h2>Vamos Conversar?</h2>
+    <p style="margin-bottom: 30px; color: var(--text-dim);">Estou aberto a novas oportunidades e colaborações.</p>
+    <p>📧 </p>https://github.com/vandervn  </p>
+    <p style="margin-bottom: 30px;">🔗 github.com/seu-usuario</p>
+    <button class="btn-contact" onclick="alert('Enviando sinal para a base...')">Mandar Mensagem</button>
+</section>
+
+<footer>
+    <p>© 2026 - Desenvolvedor Full Stack • Programador Java Script.</p>
+</footer>
+
+</body>
+</html>
